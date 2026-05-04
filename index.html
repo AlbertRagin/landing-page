@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT Courses — Learn Programming</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" role="banner">
+    <div class="container">
+      <a href="#" class="logo" aria-label="Логотип IT Courses">IT Courses</a>
+      <nav class="nav" aria-labelledby="main-nav-label">
+        <h2 id="main-nav-label" class="visually-hidden">Основное меню</h2>
+        <ul class="nav__list" role="menubar">
+          <li class="nav__item"><a href="#features" role="menuitem">Преимущества</a></li>
+          <li class="nav__item"><a href="#pricing" role="menuitem">Тарифы</a></li>
+          <li class="nav__item"><a href="#contact" role="menuitem">Контакты</a></li>
+          <li class="nav__item"><a href="#" role="menuitem" class="btn cta-btn">Начать обучение</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container">
+        <h1 class="hero__title">Освойте IT-профессию с нуля</h1>
+        <p class="hero__subtitle">Интерактивные курсы по программированию для начинающих и профессионалов</p>
+        <a href="#pricing" class="btn cta-btn hero__cta">Выбрать курс</a>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container">
+        <h2 class="section-title">Почему выбирают нас</h2>
+        <div class="features__grid">
+          <div class="feature-card">
+            <h3 class="feature-card__title">Практика на реальных задачах</h3>
+            <p class="feature-card__text">Решайте задачи, которые встречаются в реальной работе разработчиков.</p>
+          </div>
+          <div class="feature-card">
+            <h3 class="feature-card__title">Поддержка наставников</h3>
+            <p class="feature-card__text">Получите помощь от опытных программистов на каждом этапе обучения.</p>
+          </div>
+          <div class="feature-card">
+            <h3 class="feature-card__title">Гибкий график</h3>
+            <p class="feature-card__text">Учите в удобное время — доступ к материалам 24/7.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <h2 class="section-title">Выберите подходящий тариф</h2>
+        <div class="pricing__grid">
+          <div class="pricing-card">
+            <h3 class="pricing-card__title">Базовый</h3>
+            <div class="pricing-card__price">5 990 руб.</div>
+            <ul class="pricing-card__features">
+              <li>Доступ к базовым модулям</li>
+              <li>Чат поддержки</li>
+              <li>Сертификат</li>
+            </ul>
+            <a href="#" class="btn pricing-card__btn">Выбрать</a>
+          </div>
+          <div class="pricing-card pricing-card--popular">
+            <span class="pricing-card__popular">Популярный</span>
+            <h3 class="pricing-card__title">Профессиональный</h3>
+            <div class="pricing-card__price">12 990 руб.</div>
+            <ul class="pricing-card__features">
+              <li>Все модули курса</li>
+              <li>Персональный наставник</li>
+              <li>Помощь в трудоустройстве</li>
+              <li>Расширенный сертификат</li>
+            </ul>
+            <a href="#" class="btn pricing-card__btn">Выбрать</a>
+          </div>
+          <div class="pricing-card">
+            <h3 class="pricing-card__title">Премиум</h3>
+            <div class="pricing-card__price">24 990 руб.</div>
+            <ul class="pricing-card__features">
+              <li>Полный доступ ко всем курсам</li>
+              <li>Индивидуальные консультации</li>
+              <li>Приоритетная поддержка</li>
+              <li>VIP-сертификат</li>
+            </ul>
+            <a href="#" class="btn pricing-card__btn">Выбрать</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Свяжитесь с нами</h2>
+        <form class="contact-form" aria-labelledby="contact-form-label">
+          <h3 id="contact-form-label" class="visually-hidden">Форма обратной связи</h3>
+          <div class="form-group">
+            <label for="name" class="form-label">Имя</label>
+            <input type="text" id="name" name="name" required aria-required="true" class="form-input">
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" name="email" required aria-required="true" class="form-input">
+          </div>
+          <div class="form-group">
+            <label for="message" class="form-label">Сообщение</label>
+            <textarea id="message" name="message" rows="4" required aria-required="true" class="form-textarea"></textarea>
+          </div>
+          <button type="submit" class="btn cta-btn contact-form__submit">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <p class="footer__copyright">&copy; 2024 IT Courses. Все права защищены.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Telegram">Telegram</a>
+        <a href="#" aria-label="VK">VK</a>
+        <a href="#" aria-label="YouTube">YouTube</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
